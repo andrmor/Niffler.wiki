@@ -1,0 +1,1 @@
+Niffler is distributed under a Public license | Fev 2017 LIP-Coimbra development team
