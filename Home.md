@@ -2,6 +2,6 @@
 ***
 NiftyRec: http://niftyrec.scienceontheweb.net/wordpress/
 
-*HowTos
+*HowTo
 ***
  
